@@ -126,6 +126,9 @@ project-rap-sheet/
 │   ├── README.md
 │   ├── wrangling.ipynb
 │   └── imputation.ipynb
+├── notes/                     # local personal notes, git-ignored
+│   ├── research.md
+│   └── tasks.md
 ├── scripts/
 │   ├── README.md
 │   ├── fetch_youtube_channel_uploads.py
@@ -143,6 +146,17 @@ project-rap-sheet/
 ├── .python-version
 └── .gitignore
 ```
+
+### Personal notes
+
+Use the root-level `notes/` folder for ongoing research, personal task lists,
+and rough ideas. The entire folder is git-ignored, so its contents stay local
+and are not included in a fresh clone. Create it as needed and back up any
+notes you want to keep separately.
+
+Promote settled methodology, data assumptions, and decisions into `docs/` or
+`notebooks/README.md` so they remain part of the project's committed record.
+The pipeline should not depend on files in `notes/`.
 
 ## Setup
 
