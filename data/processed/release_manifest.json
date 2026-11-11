@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "created_at": "2026-10-17T02:36:56.684873+00:00",
-  "pipeline_commit": "e4bc1fec8f872d83c8b5889e3f1e393a08ec4ac7",
+  "created_at": "2026-11-11T20:50:06.230920+00:00",
+  "pipeline_commit": "5e8c81d7b21249f3432bbba789da40381ad6a2b4",
   "contract_versions": {
     "raw.youtube_uploads": 2,
     "raw.youtube_video_metrics": 1,
@@ -25,8 +25,8 @@
   },
   "inputs": {
     "data/annotations/battle_results.csv": {
-      "sha256": "b56b6494d1b673e720564e76a4b4008ec7ef9361c08eb851e9f638deb4885de4",
-      "canonical_bytes": 58139
+      "sha256": "c727cfe67580eef33c652ae29be5e75b210d13957828fbfb1b0f919a21971acd",
+      "canonical_bytes": 58649
     },
     "data/emcee_aliases.csv": {
       "sha256": "d558557efac9a3c19ba7d877e61ee6e829d569e3ddc129cc3fe4a25a78d4fc5a",
@@ -57,16 +57,16 @@
       "canonical_bytes": 31
     },
     "data/raw/matchup_events_metadata.csv": {
-      "sha256": "a0e5f67d59eadf5f00fa50979ade75a9f8aacbdb05e629e410b6340a63961e75",
-      "canonical_bytes": 308459
+      "sha256": "35e42fa43b8794e17be836b24644581bf620bbe946ffa427c4ca673fd098211e",
+      "canonical_bytes": 310400
     },
     "data/raw/versetracker_event_dates.csv": {
       "sha256": "ae1f1966239549150227e8ea64030cdf5e8cd6988f1ad0818aa5e687a820d9d1",
       "canonical_bytes": 1121
     },
     "data/raw/youtube_videos.json": {
-      "sha256": "991b83a227bc5ce0ebc42020dbd9e8d5c719d6679136dfe0ec89c02d06f231ba",
-      "canonical_bytes": 4417141
+      "sha256": "bfad68adbe9ce4598d7b4ad893b411aa282e651196c900c9acef6eebecd9ba78",
+      "canonical_bytes": 4442389
     },
     "data/rules/event_exclusions.csv": {
       "sha256": "6c0abda67a2d04d3ddab42bd21c30e8e4f123ef13e1b826c371e1705754d1ee4",
@@ -79,30 +79,30 @@
   },
   "outputs": {
     "data/processed/ft_battles.json": {
-      "sha256": "f0afe8035e794f62a97ef1fd2613dba685d4e241472b1931d3218a663d0bec18",
-      "canonical_bytes": 599302,
-      "rows": 1309
+      "sha256": "8d119bdb854b3b5bd072e75840ce3d3748a69520ffc99023ee16fe323e921077",
+      "canonical_bytes": 604789,
+      "rows": 1321
     },
     "data/processed/battle_participants.csv": {
-      "sha256": "80ff1306b236438db340998f46d861ef55c4f5977e8910fd9db114bfc40bb194",
-      "canonical_bytes": 311255,
-      "rows": 2622
+      "sha256": "673b1e41b1e1d520c5cc33db397a4510d49e5339e2c6da09f2eb3b6a7e900e77",
+      "canonical_bytes": 314117,
+      "rows": 2646
     },
     "data/processed/emcees.csv": {
-      "sha256": "17f1740694c8361b17e2a63114cd72b25c7c63a345bd5299d0240ed8a0610fe8",
-      "canonical_bytes": 4877,
-      "rows": 422
+      "sha256": "e02678c82dab2361b04662ddb38844d338a8eaf56c4f2cde559356d9b5471f65",
+      "canonical_bytes": 4932,
+      "rows": 427
     }
   },
   "counts": {
-    "raw_uploads": 1937,
-    "raw_events": 1450,
-    "candidate_battles": 1309,
-    "excluded_uploads": 617,
+    "raw_uploads": 1952,
+    "raw_events": 1462,
+    "candidate_battles": 1321,
+    "excluded_uploads": 620,
     "review_uploads": 0,
     "missing_results": 0,
-    "participants": 2622,
-    "emcees": 422
+    "participants": 2646,
+    "emcees": 427
   },
   "release_problems": []
 }

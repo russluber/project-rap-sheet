@@ -49,375 +49,380 @@ emcee_id,emcee_name
 48,Bonet
 49,Bords
 50,Boy Sleuth
-51,C-Quence
-52,CJ
-53,CNine
-54,CRhyme
-55,Caliber
-56,Cameltoe
-57,Caspher
-58,Castillo
-59,Castyboy
-60,Caytriyu
-61,Cedie
-62,Cerberus
-63,Chaliz
-64,Charron
-65,Chibi
-66,Choyfacts
-67,Chris Ace
-68,Chung
-69,Class G
-70,Classico
-71,Climax
-72,Cloud9
-73,Cool Kidd
-74,Cors
-75,Crazy3ck
-76,Crazymix
-77,Cricket
-78,CripLi
-79,Crispy Fetus
-80,Crypto
-81,Cygnus
-82,D-Flow Uno
-83,Daddy Joe D
-84,Daging
-85,Dalmacio Armas
-86,Damsa
-87,Datu
-88,Dave Denver
-89,Dave Ill
-90,Davera
-91,Deadline
-92,Dee
-93,Dello
-94,Derekta
-95,Dhictah
-96,Dhuski
-97,Diddle
-98,Dilim
-99,DimeBag Daryl
-100,Dirtbag Dan
-101,Doc Pau
-102,Dodong Saypa
-103,Don Busabos
-104,Don Pao
-105,Don Rafael
-106,Donnie
-107,Dopee
-108,Dosage
-109,Double D
-110,Double Dice
-111,Drei
-112,Driex
-113,Drop D
-114,Duma
-115,Durante
-116,EJ Power
-117,Earth-J
-118,Ejo
-119,El D'no
-120,El Quiel
-121,Elbiz
-122,Elias
-123,Emar Industriya
-124,Empithri
-125,Ets
-126,Exodus
-127,Fangs
-128,Ferdie
-129,Fernie
-130,Flict-G
-131,Flipzydot1
-132,Fongger
-133,Fourth Tune
-134,Freek
-135,Frinze
-136,Frooz
-137,Fuego
-138,Fukuda
-139,G-Clown
-140,G-Mar
-141,G-Spot
-142,GI
-143,GL
-144,Gameboy
-145,Gap
-146,Ghandi
-147,Gin
-148,Goriong Talas
-149,Gustav
-150,Harlem
-151,Harvey
-152,Hazky
-153,Hearty
-154,Hempphil
-155,Henz
-156,Hespero
-157,Hizuka
-158,Icaruz
-159,Ice
-160,Ice Bergg
-161,Ilaya
-162,Illtimate
-163,Invictus
-164,Ivar
-165,J-Blaque
-166,J-King
-167,J-Lem
-168,J-Skeelz
-169,J2DP
-170,JB
-171,JDee
-172,JP
-173,JR Zero
-174,Jabo
-175,Jade Wunn
-176,Jaffie
-177,Jahmen J
-178,Jamal
-179,James Overman
-180,Jamy Sykes
-181,Jawz
-182,Jaytee
-183,Jecoy
-184,JedLi
-185,Jhapormz
-186,Jigsaw
-187,John Delo
-188,Jojo
-189,Jonas
-190,Jorer
-191,Josh G
-192,Juan Tamad
-193,K-Ram
-194,K-Vill
-195,KJah
-196,KJap
-197,Kahir
-198,Kalidido
-199,Kalixs
-200,Kamandag
-201,Kaream
-202,Karisma
-203,Katana
-204,Kedo
-205,Keelan
-206,Keji
-207,Kenzer
-208,Khen Magat
-209,Kial
-210,Krack
-211,Kregga
-212,Kris Delano
-213,Kritiko
-214,Kros
-215,Krusa
-216,Kulas
-217,Kuscan
-218,Lanzeta
-219,Lawrence
-220,Lax Hartis
-221,Lazta
-222,Left Eye Blind
-223,Lemi
-224,Lhipkram
-225,Libs
-226,Lil Coli
-227,Lil Sisa
-228,Lil Weng
-229,LilJohn
-230,LilStrocks
-231,LilWeng
-232,Linax
-233,Lirikal
-234,Lloyd
-235,Loco
-236,Loe Pesci
-237,Loon
-238,Loonie
-239,Lord Manuel
-240,Luck Loosh
-241,Luke
-242,Luxuria
-243,M Zhayt
-244,MC Stiff
-245,MJC
-246,Mac T
-247,Mackata
-248,Madd NJ
-249,Makii
-250,Malupit
-251,Manda Baliw
-252,Mardszen
-253,Marichu
-254,Mark Grist
-255,Marshall Bonifacio
-256,Martin
-257,MastaFeat
-258,Mastamine
-259,Maxford
-260,Mazstah Locco
-261,Melchrist
-262,Meraj
-263,Mhel
-264,Mhot
-265,Mike Makata
-266,Mikidee
-267,Miks Maharlika
-268,Mimack
-269,Mison
-270,Mistah Lefty
-271,Mizayld
-272,Mocks Wun
-273,Munchito
-274,Murdz
-275,N-Flowinz
-276,Nadnad
-277,Nasha
-278,Nathan
-279,Negatibo
-280,Negho Gy
-281,NellyBoy
-282,Nerd Skillz
-283,Nikki
-284,NothingElse
-285,Notorious
-286,Numerhus
-287,OG Ulo
-288,Omar Baliw
-289,Onaks
-290,One Lie Ace
-291,One3d
-292,OnliSon
-293,Oxsmugg
-294,Ozarugami
-295,Paktisoy
-296,Pamoso
-297,Papew
-298,Parz
-299,Pen Pluma
-300,Philos
-301,Pistolero
-302,Placz
-303,Plaridhel
-304,Plazma
-305,Poison13
-306,PriceTagg
-307,Primethugz
-308,Prince Rhyme
-309,Prosecutor Billy
-310,Protege
-311,Psycho
-312,Psykadelik
-313,R-Zone
-314,RBTO
-315,RG
-316,Raizen
-317,Ran
-318,Range
-319,Ranieboy
-320,Rapido
-321,Raynoa
-322,Razick
-323,Redd Blot
-324,Rentao
-325,Renzaurus
-326,Resiak
-327,Rich Flo
-328,Righteous One
-329,Rish
-330,Romano
-331,Ron Aaron
-332,Ru
-333,Rudic
-334,Ruffian
-335,Ryl
-336,Sael
-337,Saff
-338,Saint Ice
-339,Sak Maestro
-340,Sanctuz
-341,Sayadd
-342,Sayantipiko
-343,Scars
-344,Sensei
-345,Sev
-346,Shaboy
-347,Shazaam
-348,Shehyee
-349,Shernan
-350,Si7ick
-351,Sibil
-352,Sickreto
-353,Siege
-354,Silencer
-355,Silent Effect
-356,SinCity
-357,SingleShot
-358,Sinio
-359,SirDeo
-360,Sixth Threat
-361,Skarm
-362,Slimer
-363,SlockOne
-364,Smugglaz
-365,Snatch
-366,Sniper
-367,Snob
-368,Sparo
-369,Steven
-370,Stielo
-371,Stiff
-372,Supremo
-373,Sur Henyo
-374,Tactmatic
-375,Tantrum
-376,Target
-377,Tatz Maven
-378,Thike
-379,Third D
-380,Threb
-381,Tikboy
-382,Tim
-383,Tipsy D
-384,Toma Hawk
-385,Towpher
-386,Troublesome
-387,Tulala
-388,Tuz
-389,Tweng
-390,Twister
-391,Twizzie
-392,Uno Mas
-393,VLD
-394,Val
-395,Vampi
-396,Verb
-397,Verse1
-398,Vitrum
-399,W Beat
-400,Wang Boo
-401,Wangbo Loco
-402,Whitey Uno
-403,Wise Wun
-404,Wrathsol
-405,XZVT
-406,YV
-407,Yagi
-408,Yelshawn
-409,YoungOne
-410,Yuniko
-411,Z-Han
-412,Zain Azrai
-413,Zaito
-414,Zaki
-415,Zantaza
-416,Zend Luke
-417,Zero Hour
-418,Zero MB
-419,Zeus
-420,Zinntax
-421,Zion
-422,Zucchetto
+51,Bwayn
+52,C-Quence
+53,CJ
+54,CNine
+55,CRhyme
+56,Caliber
+57,Cameltoe
+58,Caspher
+59,Castillo
+60,Castyboy
+61,Caytriyu
+62,Cedie
+63,Cerberus
+64,Chaliz
+65,Charron
+66,Chibi
+67,Choyfacts
+68,Chris Ace
+69,Chung
+70,Class G
+71,Classico
+72,Climax
+73,Cloud9
+74,Cool Kidd
+75,Cors
+76,Crazy3ck
+77,Crazymix
+78,Cricket
+79,CripLi
+80,Crispy Fetus
+81,Crypto
+82,Cygnus
+83,D-Flow Uno
+84,Daddy Joe D
+85,Daging
+86,Dalmacio Armas
+87,Damsa
+88,Datu
+89,Dave Denver
+90,Dave Ill
+91,Davera
+92,Deadline
+93,Dee
+94,Dello
+95,Derekta
+96,Dhictah
+97,Dhuski
+98,Diddle
+99,Dilim
+100,DimeBag Daryl
+101,Dirtbag Dan
+102,Doc Pau
+103,Dodong Saypa
+104,Don Busabos
+105,Don Pao
+106,Don Rafael
+107,Donnie
+108,Dopee
+109,Dosage
+110,Double D
+111,Double Dice
+112,Drei
+113,Driex
+114,Drop D
+115,Duma
+116,Durante
+117,EJ Power
+118,Earth-J
+119,Ejo
+120,El D'no
+121,El Quiel
+122,Elbiz
+123,Elias
+124,Emar Industriya
+125,Empithri
+126,Ets
+127,Exodus
+128,Fangs
+129,Ferdie
+130,Fernie
+131,Flict-G
+132,Flipzydot1
+133,Fongger
+134,Fourth Tune
+135,Freek
+136,Frinze
+137,Frooz
+138,Fuego
+139,Fukuda
+140,G-Clown
+141,G-Mar
+142,G-Spot
+143,GI
+144,GL
+145,Gameboy
+146,Gap
+147,Ghandi
+148,Gin
+149,Goriong Talas
+150,Gustav
+151,Harlem
+152,Harvey
+153,Hazky
+154,Hearty
+155,Heinskill
+156,Hempphil
+157,Henz
+158,Hespero
+159,Hizuka
+160,Icaruz
+161,Ice
+162,Ice Bergg
+163,Ilaya
+164,Illtimate
+165,Invictus
+166,Ivar
+167,J-Blaque
+168,J-King
+169,J-Lem
+170,J-Skeelz
+171,J2DP
+172,JB
+173,JDee
+174,JP
+175,JR Zero
+176,Jabo
+177,Jade Wunn
+178,Jaffie
+179,Jahmen J
+180,Jamal
+181,James Overman
+182,Jamy Sykes
+183,Jawz
+184,Jaytee
+185,Jecoy
+186,JedLi
+187,Jhapormz
+188,Jigsaw
+189,John Delo
+190,Jojo
+191,Jonas
+192,Jorer
+193,Josh G
+194,Juan Tamad
+195,K-Ram
+196,K-Vill
+197,KJah
+198,KJap
+199,Kahir
+200,Kalidido
+201,Kalixs
+202,Kamandag
+203,Kaream
+204,Karisma
+205,Katana
+206,Kedo
+207,Keelan
+208,Keji
+209,Kenzer
+210,Khen Magat
+211,Kial
+212,Krack
+213,Kregga
+214,Kris Delano
+215,Kritiko
+216,Kros
+217,Krusa
+218,Kulas
+219,Kuscan
+220,Lanzeta
+221,Lawrence
+222,Lax Hartis
+223,Lazta
+224,Left Eye Blind
+225,Lemi
+226,Lhipkram
+227,Libs
+228,Lil Coli
+229,Lil Sisa
+230,Lil Weng
+231,LilJohn
+232,LilStrocks
+233,LilWeng
+234,Linax
+235,Lirikal
+236,Lloyd
+237,Loco
+238,Loe Pesci
+239,Loon
+240,Loonie
+241,Lord Manuel
+242,Lucas
+243,Luck Loosh
+244,Luke
+245,Luxuria
+246,M Zhayt
+247,MC Stiff
+248,MJC
+249,Mac T
+250,Mackata
+251,Madd NJ
+252,Makii
+253,Malupit
+254,Manda Baliw
+255,Mardszen
+256,Marichu
+257,Mark Grist
+258,Marshall Bonifacio
+259,Martin
+260,MastaFeat
+261,Mastamine
+262,Maxford
+263,Mazstah Locco
+264,Melchrist
+265,Meraj
+266,Mhel
+267,Mhot
+268,Mike Makata
+269,Mikidee
+270,Miks Maharlika
+271,Mimack
+272,Mison
+273,Mistah Lefty
+274,Mizayld
+275,Mocks Wun
+276,Munchito
+277,Murdz
+278,N-Flowinz
+279,Nadnad
+280,Nasha
+281,Nathan
+282,Negatibo
+283,Negho Gy
+284,NellyBoy
+285,Nerd Skillz
+286,Nikki
+287,NothingElse
+288,Notorious
+289,Numerhus
+290,OG Ulo
+291,Omar Baliw
+292,Omerta
+293,Onaks
+294,One Lie Ace
+295,One3d
+296,OnliSon
+297,Oxsmugg
+298,Ozarugami
+299,Paktisoy
+300,Pamoso
+301,Papew
+302,Parz
+303,Pen Pluma
+304,Philos
+305,Pistolero
+306,Placz
+307,Plaridhel
+308,Plazma
+309,Poison13
+310,PriceTagg
+311,Primethugz
+312,Prince Rhyme
+313,Prosecutor Billy
+314,Protege
+315,Psycho
+316,Psykadelik
+317,R-Zone
+318,RBTO
+319,RG
+320,Raizen
+321,Ran
+322,Range
+323,Ranieboy
+324,Rapido
+325,Raynoa
+326,Razick
+327,Redd Blot
+328,Rentao
+329,Renzaurus
+330,Resiak
+331,Rich Flo
+332,Righteous One
+333,Rish
+334,Romano
+335,Ron Aaron
+336,Ru
+337,Rudic
+338,Ruffian
+339,Ryl
+340,Sael
+341,Saff
+342,Saint Ice
+343,Sak Maestro
+344,Sanctuz
+345,Sayadd
+346,Sayantipiko
+347,Scars
+348,Sensei
+349,Sev
+350,Shaboy
+351,Shazaam
+352,Shehyee
+353,Shernan
+354,Shydo
+355,Si7ick
+356,Sibil
+357,Sickreto
+358,Siege
+359,Silencer
+360,Silent Effect
+361,SinCity
+362,SingleShot
+363,Sinio
+364,SirDeo
+365,Sixth Threat
+366,Skarm
+367,Slimer
+368,SlockOne
+369,Smugglaz
+370,Snatch
+371,Sniper
+372,Snob
+373,Sparo
+374,Steven
+375,Stielo
+376,Stiff
+377,Supremo
+378,Sur Henyo
+379,Tactmatic
+380,Tantrum
+381,Target
+382,Tatz Maven
+383,Thike
+384,Third D
+385,Threb
+386,Tikboy
+387,Tim
+388,Tipsy D
+389,Toma Hawk
+390,Towpher
+391,Troublesome
+392,Tulala
+393,Tuz
+394,Tweng
+395,Twister
+396,Twizzie
+397,Uno Mas
+398,VLD
+399,Val
+400,Vampi
+401,Verb
+402,Verse1
+403,Vitrum
+404,W Beat
+405,Wang Boo
+406,Wangbo Loco
+407,Whitey Uno
+408,Wise Wun
+409,Wrathsol
+410,XZVT
+411,YV
+412,Yagi
+413,Yelshawn
+414,YoungOne
+415,Yuniko
+416,Z-Han
+417,Zain Azrai
+418,Zaito
+419,Zaki
+420,Zantaza
+421,Zend Luke
+422,Zero Hour
+423,Zero MB
+424,Zeus
+425,Zinntax
+426,Zion
+427,Zucchetto

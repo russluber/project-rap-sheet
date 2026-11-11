@@ -1,4 +1,28 @@
 battle_id,matchup,event_name,event_date,upload_date,emcee,participant_slot,participant_role,participation_status,appearance_credit,battle_credit
+p2ftxYSknNw,Pen Pluma vs Ryl,Gubat 16,2026-08-29,2026-11-09 12:22:59,Pen Pluma,emcee1,scheduled,appeared,True,True
+p2ftxYSknNw,Pen Pluma vs Ryl,Gubat 16,2026-08-29,2026-11-09 12:22:59,Ryl,emcee2,scheduled,appeared,True,True
+Zr-zWvzdXOY,Shydo vs Dee,Rapollo Mindfields 2026,2026-08-28,2026-11-07 11:55:16,Shydo,emcee1,scheduled,appeared,True,True
+Zr-zWvzdXOY,Shydo vs Dee,Rapollo Mindfields 2026,2026-08-28,2026-11-07 11:55:16,Dee,emcee2,scheduled,appeared,True,True
+GASkVueyiJ0,Bwayn vs Lucas,Rapollo Mindfields 2026,2026-08-28,2026-11-05 13:27:47,Bwayn,emcee1,scheduled,appeared,True,True
+GASkVueyiJ0,Bwayn vs Lucas,Rapollo Mindfields 2026,2026-08-28,2026-11-05 13:27:47,Lucas,emcee2,scheduled,appeared,True,True
+D8Z07iufBZU,John Delo vs Heinskill,Gubat 16,2026-08-29,2026-11-03 12:16:52,John Delo,emcee1,scheduled,appeared,True,True
+D8Z07iufBZU,John Delo vs Heinskill,Gubat 16,2026-08-29,2026-11-03 12:16:52,Heinskill,emcee2,scheduled,appeared,True,True
+I15BzyoYHps,Bisente vs Nadnad,Gubat 16,2026-08-29,2026-10-31 14:02:41,Bisente,emcee1,scheduled,appeared,True,True
+I15BzyoYHps,Bisente vs Nadnad,Gubat 16,2026-08-29,2026-10-31 14:02:41,Nadnad,emcee2,scheduled,appeared,True,True
+Y0a7DltONwc,Omerta vs Cedie,Rapollo Mindfields 2026,2026-08-28,2026-10-29 14:16:11,Omerta,emcee1,scheduled,appeared,True,True
+Y0a7DltONwc,Omerta vs Cedie,Rapollo Mindfields 2026,2026-08-28,2026-10-29 14:16:11,Cedie,emcee2,scheduled,appeared,True,True
+GgoVw7zFyFI,LilStrocks vs Loco,Rapollo Mindfields 2026,2026-08-28,2026-10-29 13:09:23,LilStrocks,emcee1,scheduled,appeared,True,True
+GgoVw7zFyFI,LilStrocks vs Loco,Rapollo Mindfields 2026,2026-08-28,2026-10-29 13:09:23,Loco,emcee2,scheduled,appeared,True,True
+SyqzRpnYtEg,Mistah Lefty vs Article Clipted,Gubat 16,2026-08-29,2026-10-27 13:44:04,Mistah Lefty,emcee1,scheduled,appeared,True,True
+SyqzRpnYtEg,Mistah Lefty vs Article Clipted,Gubat 16,2026-08-29,2026-10-27 13:44:04,Article Clipted,emcee2,scheduled,appeared,True,True
+nxhl1K13FlY,Shaboy vs Ivar,Gubat 16,2026-08-29,2026-10-24 13:08:57,Shaboy,emcee1,scheduled,appeared,True,True
+nxhl1K13FlY,Shaboy vs Ivar,Gubat 16,2026-08-29,2026-10-24 13:08:57,Ivar,emcee2,scheduled,appeared,True,True
+xkuHU5mPOEk,Jonas vs Ban,Gubat 16,2026-08-29,2026-10-22 12:26:48,Jonas,emcee1,scheduled,appeared,True,True
+xkuHU5mPOEk,Jonas vs Ban,Gubat 16,2026-08-29,2026-10-22 12:26:48,Ban,emcee2,scheduled,appeared,True,True
+Oks1q9XUusA,Lhipkram vs Saint Ice,Gubat 16,2026-08-29,2026-10-20 12:52:29,Lhipkram,emcee1,scheduled,appeared,True,True
+Oks1q9XUusA,Lhipkram vs Saint Ice,Gubat 16,2026-08-29,2026-10-20 12:52:29,Saint Ice,emcee2,scheduled,appeared,True,True
+y1EQ6P9nnbQ,Katana vs J-Blaque,Gubat 16,2026-08-29,2026-10-17 15:44:58,Katana,emcee1,scheduled,appeared,True,True
+y1EQ6P9nnbQ,Katana vs J-Blaque,Gubat 16,2026-08-29,2026-10-17 15:44:58,J-Blaque,emcee2,scheduled,appeared,True,True
 Kx7ApbMQwzs,Exodus vs Z-Han,Write Off Way 2,2026-08-08,2026-10-16 10:33:01,Exodus,emcee1,scheduled,appeared,True,True
 Kx7ApbMQwzs,Exodus vs Z-Han,Write Off Way 2,2026-08-08,2026-10-16 10:33:01,Z-Han,emcee2,scheduled,appeared,True,True
 -voA-f0ApwY,Kulas vs Saff,Write Off Way 2,2026-08-08,2026-10-13 13:00:57,Kulas,emcee1,scheduled,appeared,True,True
@@ -1413,10 +1437,10 @@ KELX-x_1ZGg,Shehyee vs Lhipkram,Second Sight 6,2018-03-16,2018-05-30 11:58:36,Sh
 KELX-x_1ZGg,Shehyee vs Lhipkram,Second Sight 6,2018-03-16,2018-05-30 11:58:36,Lhipkram,emcee2,scheduled,appeared,True,True
 hr6CxxuHwcw,Loonie vs Mark Grist,Unibersikulo 4,2016-10-29,2018-05-25 10:39:19,Loonie,emcee1,scheduled,appeared,True,True
 hr6CxxuHwcw,Loonie vs Mark Grist,Unibersikulo 4,2016-10-29,2018-05-25 10:39:19,Mark Grist,emcee2,scheduled,appeared,True,True
-R465GdZsIR4,Lhipkram vs Sixth Threat,Ahon 8,2017-12-09,2018-05-03 09:36:42,Lhipkram,emcee1,scheduled,appeared,True,True
-R465GdZsIR4,Lhipkram vs Sixth Threat,Ahon 8,2017-12-09,2018-05-03 09:36:42,Sixth Threat,emcee2,scheduled,appeared,True,True
 d60VR04Udrs,G-Clown vs Towpher,Ahon 8,2017-12-08,2018-05-03 09:36:42,G-Clown,emcee1,scheduled,appeared,True,True
 d60VR04Udrs,G-Clown vs Towpher,Ahon 8,2017-12-08,2018-05-03 09:36:42,Towpher,emcee2,scheduled,appeared,True,True
+R465GdZsIR4,Lhipkram vs Sixth Threat,Ahon 8,2017-12-09,2018-05-03 09:36:42,Lhipkram,emcee1,scheduled,appeared,True,True
+R465GdZsIR4,Lhipkram vs Sixth Threat,Ahon 8,2017-12-09,2018-05-03 09:36:42,Sixth Threat,emcee2,scheduled,appeared,True,True
 xIXPyHZg8dI,Ilaya vs Emar Industriya,Ahon 8,2017-12-09,2018-05-03 09:36:41,Ilaya,emcee1,scheduled,appeared,True,True
 xIXPyHZg8dI,Ilaya vs Emar Industriya,Ahon 8,2017-12-09,2018-05-03 09:36:41,Emar Industriya,emcee2,scheduled,appeared,True,True
 VgugLPhVlqU,Jonas vs CripLi,Ahon 8,2017-12-08,2018-04-27 12:45:55,Jonas,emcee1,scheduled,appeared,True,True
@@ -1953,10 +1977,10 @@ IQtPpzerEUw,Omar Baliw vs Left Eye Blind,Zoning Quarter Finals,2014-08-30,2014-1
 IQtPpzerEUw,Omar Baliw vs Left Eye Blind,Zoning Quarter Finals,2014-08-30,2014-11-16 14:18:57,Left Eye Blind,emcee2,scheduled,appeared,True,True
 0vJSKdQxlZw,Elbiz vs LilJohn,Zoning Quarter Finals,2014-08-30,2014-11-12 11:20:07,Elbiz,emcee1,scheduled,appeared,True,True
 0vJSKdQxlZw,Elbiz vs LilJohn,Zoning Quarter Finals,2014-08-30,2014-11-12 11:20:07,LilJohn,emcee2,scheduled,appeared,True,True
-7zTePLcK0gE,Kris Delano vs Prosecutor Billy,Zoning Quarter Finals,2014-08-30,2014-11-07 10:54:25,Kris Delano,emcee1,scheduled,appeared,True,True
-7zTePLcK0gE,Kris Delano vs Prosecutor Billy,Zoning Quarter Finals,2014-08-30,2014-11-07 10:54:25,Prosecutor Billy,emcee2,scheduled,appeared,True,True
 wkxxY43BrMo,Batas vs Rudic,Zoning Quarter Finals,2014-08-30,2014-11-07 10:54:25,Batas,emcee1,scheduled,appeared,True,True
 wkxxY43BrMo,Batas vs Rudic,Zoning Quarter Finals,2014-08-30,2014-11-07 10:54:25,Rudic,emcee2,scheduled,appeared,True,True
+7zTePLcK0gE,Kris Delano vs Prosecutor Billy,Zoning Quarter Finals,2014-08-30,2014-11-07 10:54:25,Kris Delano,emcee1,scheduled,appeared,True,True
+7zTePLcK0gE,Kris Delano vs Prosecutor Billy,Zoning Quarter Finals,2014-08-30,2014-11-07 10:54:25,Prosecutor Billy,emcee2,scheduled,appeared,True,True
 Qj1eJV9m7lc,Asero vs Jaffie,Aspakan 2,2014-07-19,2014-11-03 02:16:19,Asero,emcee1,scheduled,appeared,True,True
 Qj1eJV9m7lc,Asero vs Jaffie,Aspakan 2,2014-07-19,2014-11-03 02:16:19,Jaffie,emcee2,scheduled,appeared,True,True
 lq_1doRWQhM,Romano vs Harvey,Aspakan 2,2014-07-19,2014-11-03 02:16:10,Romano,emcee1,scheduled,appeared,True,True
@@ -2191,10 +2215,10 @@ els9-KmLE98,Flict-G vs Daddy Joe D,Wall Lords Philippines,2012-10-13,2013-01-23 
 els9-KmLE98,Flict-G vs Daddy Joe D,Wall Lords Philippines,2012-10-13,2013-01-23 12:37:51,Daddy Joe D,emcee2,scheduled,appeared,True,True
 Y2rF6cSCjmY,Goriong Talas vs Flipzydot1,Wall Lords Philippines,2012-10-13,2013-01-23 12:16:03,Goriong Talas,emcee1,scheduled,appeared,True,True
 Y2rF6cSCjmY,Goriong Talas vs Flipzydot1,Wall Lords Philippines,2012-10-13,2013-01-23 12:16:03,Flipzydot1,emcee2,scheduled,appeared,True,True
-xOz3Ju-Oq_c,Primethugz vs Verse1,Aspakan,2012-10-06,2013-01-19 13:26:40,Primethugz,emcee1,scheduled,appeared,True,True
-xOz3Ju-Oq_c,Primethugz vs Verse1,Aspakan,2012-10-06,2013-01-19 13:26:40,Verse1,emcee2,scheduled,appeared,True,True
 _G_iDVDFnqE,Jade Wunn vs Lirikal,Aspakan,2012-10-06,2013-01-19 13:26:40,Jade Wunn,emcee1,scheduled,appeared,True,True
 _G_iDVDFnqE,Jade Wunn vs Lirikal,Aspakan,2012-10-06,2013-01-19 13:26:40,Lirikal,emcee2,scheduled,appeared,True,True
+xOz3Ju-Oq_c,Primethugz vs Verse1,Aspakan,2012-10-06,2013-01-19 13:26:40,Primethugz,emcee1,scheduled,appeared,True,True
+xOz3Ju-Oq_c,Primethugz vs Verse1,Aspakan,2012-10-06,2013-01-19 13:26:40,Verse1,emcee2,scheduled,appeared,True,True
 lCayXs4D_9M,AKT vs 2khelle,Aspakan,2012-10-06,2013-01-17 06:56:45,AKT,emcee1,scheduled,appeared,True,True
 lCayXs4D_9M,AKT vs 2khelle,Aspakan,2012-10-06,2013-01-17 06:56:45,2khelle,emcee2,scheduled,appeared,True,True
 iTldB0VfI3c,Righteous One vs Asero,Aspakan,2012-10-06,2013-01-12 12:40:56,Righteous One,emcee1,scheduled,appeared,True,True
@@ -2251,10 +2275,10 @@ bGq-PlicLjk,Stielo vs Batang X,Dagitay,2012-07-28,2012-09-24 12:43:23,Stielo,emc
 bGq-PlicLjk,Stielo vs Batang X,Dagitay,2012-07-28,2012-09-24 12:43:23,Batang X,emcee2,scheduled,appeared,True,True
 _eq5PlYBbsY,Drei vs Mazstah Locco,Dagitay,2012-07-28,2012-09-22 17:47:07,Drei,emcee1,scheduled,appeared,True,True
 _eq5PlYBbsY,Drei vs Mazstah Locco,Dagitay,2012-07-28,2012-09-22 17:47:07,Mazstah Locco,emcee2,scheduled,appeared,True,True
-aBYHNveJgTg,Ejo vs W Beat,Dagitay,2012-07-28,2012-09-15 15:23:35,Ejo,emcee1,scheduled,appeared,True,True
-aBYHNveJgTg,Ejo vs W Beat,Dagitay,2012-07-28,2012-09-15 15:23:35,W Beat,emcee2,scheduled,appeared,True,True
 OQgCm1Hk6sA,Lazta vs Sniper,Dagitay,2012-07-28,2012-09-15 15:23:35,Lazta,emcee1,scheduled,appeared,True,True
 OQgCm1Hk6sA,Lazta vs Sniper,Dagitay,2012-07-28,2012-09-15 15:23:35,Sniper,emcee2,scheduled,appeared,True,True
+aBYHNveJgTg,Ejo vs W Beat,Dagitay,2012-07-28,2012-09-15 15:23:35,Ejo,emcee1,scheduled,appeared,True,True
+aBYHNveJgTg,Ejo vs W Beat,Dagitay,2012-07-28,2012-09-15 15:23:35,W Beat,emcee2,scheduled,appeared,True,True
 WcgLqPNtiFE,Jaytee vs Jojo,Dagitay,2012-07-28,2012-09-13 06:47:29,Jaytee,emcee1,scheduled,appeared,True,True
 WcgLqPNtiFE,Jaytee vs Jojo,Dagitay,2012-07-28,2012-09-13 06:47:29,Jojo,emcee2,scheduled,appeared,True,True
 jdpjGv6o1_M,Rudic vs Mastamine,Dagitay,2012-07-28,2012-09-13 06:46:50,Rudic,emcee1,scheduled,appeared,True,True
@@ -2267,14 +2291,14 @@ B2lUNjvFsmI,Apekz vs Aklas,Dos Por Dos Semis,2012-07-06,2012-07-25 13:01:24,Apek
 B2lUNjvFsmI,Apekz vs Aklas,Dos Por Dos Semis,2012-07-06,2012-07-25 13:01:24,Aklas,emcee2,scheduled,appeared,True,True
 NJsHd-Az5M0,Aklas vs Zero Hour,Different Ways 2,2012-05-19,2012-07-25 11:46:17,Aklas,emcee1,scheduled,appeared,True,True
 NJsHd-Az5M0,Aklas vs Zero Hour,Different Ways 2,2012-05-19,2012-07-25 11:46:17,Zero Hour,emcee2,scheduled,appeared,True,True
-F073b9QocBQ,Maxford vs Dopee,Different Ways 2,2012-05-19,2012-07-18 15:03:06,Maxford,emcee1,scheduled,appeared,True,True
-F073b9QocBQ,Maxford vs Dopee,Different Ways 2,2012-05-19,2012-07-18 15:03:06,Dopee,emcee2,scheduled,appeared,True,True
 vwEhYNJ-e4g,Kamandag vs Psykadelik,Different Ways 2,2012-05-19,2012-07-18 15:03:06,Kamandag,emcee1,scheduled,appeared,True,True
 vwEhYNJ-e4g,Kamandag vs Psykadelik,Different Ways 2,2012-05-19,2012-07-18 15:03:06,Psykadelik,emcee2,scheduled,appeared,True,True
-YEAkNeofds8,AKT vs Blackleaf,Different Ways 2,2012-05-19,2012-07-16 04:43:08,AKT,emcee1,scheduled,appeared,True,True
-YEAkNeofds8,AKT vs Blackleaf,Different Ways 2,2012-05-19,2012-07-16 04:43:08,Blackleaf,emcee2,scheduled,appeared,True,True
+F073b9QocBQ,Maxford vs Dopee,Different Ways 2,2012-05-19,2012-07-18 15:03:06,Maxford,emcee1,scheduled,appeared,True,True
+F073b9QocBQ,Maxford vs Dopee,Different Ways 2,2012-05-19,2012-07-18 15:03:06,Dopee,emcee2,scheduled,appeared,True,True
 ghkHFrvVrPk,Snob vs Kalidido,Different Ways 2,2012-05-19,2012-07-16 04:43:08,Snob,emcee1,scheduled,appeared,True,True
 ghkHFrvVrPk,Snob vs Kalidido,Different Ways 2,2012-05-19,2012-07-16 04:43:08,Kalidido,emcee2,scheduled,appeared,True,True
+YEAkNeofds8,AKT vs Blackleaf,Different Ways 2,2012-05-19,2012-07-16 04:43:08,AKT,emcee1,scheduled,appeared,True,True
+YEAkNeofds8,AKT vs Blackleaf,Different Ways 2,2012-05-19,2012-07-16 04:43:08,Blackleaf,emcee2,scheduled,appeared,True,True
 N8RGnLmjnRI,Rudic vs G-Spot,Different Ways 2,2012-05-19,2012-07-11 12:54:13,Rudic,emcee1,scheduled,appeared,True,True
 N8RGnLmjnRI,Rudic vs G-Spot,Different Ways 2,2012-05-19,2012-07-11 12:54:13,G-Spot,emcee2,scheduled,appeared,True,True
 5soFpWhc11w,Mac T vs Kaream,Different Ways 2,2012-05-19,2012-07-11 12:34:44,Mac T,emcee1,scheduled,appeared,True,True
@@ -2287,10 +2311,10 @@ hGSMHOzoHJU,AKT vs Daddy Joe D,The Homecoming - MastaPlann x Bambu,2012-04-14,20
 hGSMHOzoHJU,AKT vs Daddy Joe D,The Homecoming - MastaPlann x Bambu,2012-04-14,2012-06-06 14:28:59,Daddy Joe D,emcee2,scheduled,appeared,True,True
 hPK_Rk6Moco,Silencer vs Asero,Hukuman,2012-03-17,2012-05-30 15:44:15,Silencer,emcee1,scheduled,appeared,True,True
 hPK_Rk6Moco,Silencer vs Asero,Hukuman,2012-03-17,2012-05-30 15:44:15,Asero,emcee2,scheduled,appeared,True,True
-jd47us2dQOk,Kahir vs Jhapormz,Hukuman,2012-03-17,2012-05-30 15:44:14,Kahir,emcee1,scheduled,appeared,True,True
-jd47us2dQOk,Kahir vs Jhapormz,Hukuman,2012-03-17,2012-05-30 15:44:14,Jhapormz,emcee2,scheduled,appeared,True,True
 BgBRpzYmoAg,Jaffie vs Rish,Hukuman,2012-03-17,2012-05-30 15:44:14,Jaffie,emcee1,scheduled,appeared,True,True
 BgBRpzYmoAg,Jaffie vs Rish,Hukuman,2012-03-17,2012-05-30 15:44:14,Rish,emcee2,scheduled,appeared,True,True
+jd47us2dQOk,Kahir vs Jhapormz,Hukuman,2012-03-17,2012-05-30 15:44:14,Kahir,emcee1,scheduled,appeared,True,True
+jd47us2dQOk,Kahir vs Jhapormz,Hukuman,2012-03-17,2012-05-30 15:44:14,Jhapormz,emcee2,scheduled,appeared,True,True
 q988o9ZNgcY,Prosecutor Billy vs Andy G,Hukuman,2012-03-17,2012-05-26 13:47:27,Prosecutor Billy,emcee1,scheduled,appeared,True,True
 q988o9ZNgcY,Prosecutor Billy vs Andy G,Hukuman,2012-03-17,2012-05-26 13:47:27,Andy G,emcee2,scheduled,appeared,True,True
 7udBpNFp1J4,Sayantipiko vs 2khelle,Hukuman,2012-03-17,2012-05-26 13:46:44,Sayantipiko,emcee1,scheduled,appeared,True,True
@@ -2331,10 +2355,10 @@ qUpS-oCRP_w,Yelshawn vs Krusa,"Bara Ko, Barako",2011-12-17,2012-03-14 15:22:18,Y
 qUpS-oCRP_w,Yelshawn vs Krusa,"Bara Ko, Barako",2011-12-17,2012-03-14 15:22:18,Krusa,emcee2,scheduled,appeared,True,True
 TBiYd5z2Rxg,Goriong Talas vs Melchrist,"Bara Ko, Barako",2011-12-17,2012-03-14 13:03:50,Goriong Talas,emcee1,scheduled,appeared,True,True
 TBiYd5z2Rxg,Goriong Talas vs Melchrist,"Bara Ko, Barako",2011-12-17,2012-03-14 13:03:50,Melchrist,emcee2,scheduled,appeared,True,True
-G9099LBbwhI,Papew vs Rapido,"Bara Ko, Barako",2011-12-17,2012-03-10 12:52:11,Papew,emcee1,scheduled,appeared,True,True
-G9099LBbwhI,Papew vs Rapido,"Bara Ko, Barako",2011-12-17,2012-03-10 12:52:11,Rapido,emcee2,scheduled,appeared,True,True
 QtNa6harpTE,Elias vs Icaruz,"Bara Ko, Barako",2011-12-17,2012-03-10 12:52:11,Elias,emcee1,scheduled,appeared,True,True
 QtNa6harpTE,Elias vs Icaruz,"Bara Ko, Barako",2011-12-17,2012-03-10 12:52:11,Icaruz,emcee2,scheduled,appeared,True,True
+G9099LBbwhI,Papew vs Rapido,"Bara Ko, Barako",2011-12-17,2012-03-10 12:52:11,Papew,emcee1,scheduled,appeared,True,True
+G9099LBbwhI,Papew vs Rapido,"Bara Ko, Barako",2011-12-17,2012-03-10 12:52:11,Rapido,emcee2,scheduled,appeared,True,True
 hs_b_vaXa10,Dello vs Loonie,Ahon 3,2011-12-10,2012-03-03 16:33:42,Dello,emcee1,scheduled,appeared,True,True
 hs_b_vaXa10,Dello vs Loonie,Ahon 3,2011-12-10,2012-03-03 16:33:42,Loonie,emcee2,scheduled,appeared,True,True
 sWZIAQgiS0k,JedLi vs SinCity,Ahon 3,2011-12-10,2012-02-29 14:11:41,JedLi,emcee1,scheduled,appeared,True,True
