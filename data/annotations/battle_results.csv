@@ -19,6 +19,7 @@ id,battle_type,winner,votes_winner,votes_loser,votes_nv,votes_ot,overtime,notes
 -omScjxUAf4,judged,Invictus,5,0,0,0,no,none
 -pDXe4AsDZ4,judged,Kregga,5,0,0,0,no,none
 -pLlZ38uGTQ,judged,Dhictah,5,0,0,0,no,none
+-qdEFH4tskk,judged,3rdy,5,0,0,0,no,none
 -voA-f0ApwY,judged,Saff,5,0,0,0,no,none
 02tOO0Lydhw,judged,Vitrum,3,2,0,0,no,none
 07rjhuTjhUU,judged,Ban,4,3,0,0,no,none
@@ -208,6 +209,7 @@ id,battle_type,winner,votes_winner,votes_loser,votes_nv,votes_ot,overtime,notes
 8eQQ0f7Eo4k,judged,Dhuski,4,1,0,0,no,none
 8iEzx2dDJBA,judged,Makii,3,2,0,0,no,none
 8nD6vrvx1uo,judged,Jecoy,5,0,0,0,no,none
+8nOrg-9QrZc,judged,Zend Luke,3,2,0,0,no,Ambiguous whether or not this was a promo because the emcees requested it to become a promo battle after the battle took place but there was still judging at the end of the day so I went with the judges
 8ojejswb3Lw,judged,Abra,6,0,0,0,no,none
 8uO1viLYMSE,judged,Sickreto,5,0,0,0,no,none
 8z417WOZ4Po,judged,JDee,3,2,0,0,no,none
@@ -215,12 +217,14 @@ id,battle_type,winner,votes_winner,votes_loser,votes_nv,votes_ot,overtime,notes
 90TBRGUCSV4,judged,M Zhayt,5,0,0,0,no,none
 91LI7YJhoWE,judged,Toma Hawk,3,2,0,0,no,none
 951knu3FaAM,judged,Jonas,3,0,0,0,no,none
+98_nnqe2wp0,judged,Yagi,4,1,0,0,no,none
 9Fcq6pEO2XE,judged,Invictus,5,0,0,0,no,none
 9HYCWMi3aFg,judged,Tipsy D,5,0,0,0,no,none
 9JAF7iICrWI,judged,Sayadd,3,2,0,0,no,none
 9OYcH1Om_0s,judged,Dello,7,0,0,0,no,none
 9SMQqF1nlic,judged,Ban,5,0,0,0,no,none
 9bd3jglzTNI,judged,Jonas,4,1,0,0,no,none
+9bpJ9pySLck,judged,Siege,5,0,0,0,no,none
 9jDLmlAD1vE,judged,Baltz,4,1,0,0,no,none
 9mLXDRzq0CM,judged,Classico,3,0,0,0,no,none
 9nu7LGPqOrU,judged,Fernie,2,1,0,0,no,none
@@ -358,6 +362,7 @@ G7_0lnew0EA,judged,Harlem,4,1,0,0,no,none
 G9099LBbwhI,judged,Rapido,5,0,0,0,no,none
 G9YYPHpmZZo,judged,Ejo,4,1,0,0,no,none
 GASkVueyiJ0,judged,Lucas,2,1,0,0,no,none
+GBbWwF-5OTY,judged,Poison13,7,0,0,0,no,none
 GHPeRWceuic,judged,Pen Pluma,3,2,0,0,no,none
 GI7e_lMzigQ,judged,Melchrist,3,2,0,0,no,none
 GIMWcdGh1lI,judged,Pamoso,5,0,0,0,no,none
@@ -517,6 +522,7 @@ NQzddAr3eUM,judged,M Zhayt,5,0,0,0,no,none
 NUUgm_EqOig,judged,Apekz,7,0,0,0,no,none
 NUtI2Kdfcts,judged,Sickreto,4,1,0,0,no,none
 NYHI3wJzeE0,judged,Aelekz,4,1,0,0,no,none
+NZ63GYY7VLk,judged,EJ Power,3,2,0,0,no,none
 N_LHmFYW47c,judged,AKT,5,0,0,0,no,none
 NbrLshFJ4m8,judged,Goriong Talas,5,0,0,0,no,none
 NcFLAIy_YRc,judged,Katana,4,1,0,0,no,none
@@ -588,6 +594,7 @@ Qou0_qhERtw,judged,Sickreto,5,0,0,0,no,none
 QsQkNDepZBU,judged,BLKD,5,0,0,0,no,none
 QtNa6harpTE,judged,Icaruz,5,0,0,0,no,none
 Qu-IY_vfnSU,judged,Sur Henyo,5,0,0,0,no,none
+QzjwVj0pMOk,judged,CripLi,4,1,0,0,no,none
 R2wM-F4nTic,judged,Ban,3,2,0,0,no,none
 R465GdZsIR4,judged,Sixth Threat,3,2,0,0,no,none
 R5XnvvWW2oc,judged,Nadnad,5,0,0,0,no,none
@@ -969,6 +976,7 @@ iHsow0_k6v8,judged,Harlem,5,0,0,0,no,none
 iKDl_K5v1c8,judged,JR Zero,3,2,0,0,no,none
 iLo6xEvXRRA,judged,Zero Hour,4,1,0,0,no,none
 iO-gYTe6fQY,judged,Hespero,2,1,0,0,no,none
+iOncDWGbwJQ,judged,Empithri,5,0,0,0,no,none
 iP63klsqWeI,judged,Poison13,7,0,0,0,no,none
 iQUwhNNj9rE,judged,Saint Ice,3,2,0,0,no,none
 iReYgDruGEM,judged,R-Zone,4,1,0,0,no,none
@@ -986,6 +994,7 @@ iyO-FmxzEIA,judged,Shaboy,5,0,0,0,no,none
 j-UVdpN9n40,judged,Batas,4,1,0,0,no,none
 j3zUyCyzt2I,judged,Invictus,4,1,0,0,no,none
 j5J-QMycLRQ,judged,Asser,7,0,0,0,no,none
+j6Tqb7PXcIE,judged,GL,3,2,0,0,no,none
 jAMZ0N4V6H8,judged,Zend Luke,5,0,0,0,no,none
 jAf6OHtH4hU,judged,Sinio,5,0,0,0,no,none
 jDJD3GO69Dk,judged,G-Clown,7,0,0,0,no,none
@@ -1134,6 +1143,7 @@ psABWn3ilvM,judged,Apekz,5,0,0,0,no,none
 q7mRchSRLW4,judged,Prince Rhyme,5,0,0,0,no,none
 q988o9ZNgcY,judged,Andy G,5,0,0,0,no,none
 q9iupo8MrQE,judged,Pistolero,3,2,0,0,no,none
+qCH9_YKr6FY,judged,JR Zero,5,0,0,0,no,none
 qONgx_4uj2w,judged,Lhipkram,5,0,0,0,no,none
 qQPTSgWVb7M,judged,Aklas,6,1,0,0,no,none
 qQYa5kkggXg,judged,Plazma,5,0,0,0,no,none
@@ -1208,6 +1218,7 @@ tw6xr3BDP-k,judged,Icaruz,3,2,0,0,no,none
 txpYhgz9GkY,judged,Mocks Wun,3,0,0,2,no,none
 tyNGWmv2TZM,judged,J-Blaque,5,0,0,0,no,none
 u0A5cjagzWw,judged,Jonas,4,1,0,0,no,none
+u3-wz3LT4pw,judged,Shernan,5,0,0,0,no,none
 u3RqpqLiLo8,judged,BLKD,3,1,1,0,no,NV = no vote
 u7mYkxGWP4g,judged,Makii,3,0,0,0,no,none
 uBPRuWTbphw,judged,Batas,4,1,0,0,no,none
