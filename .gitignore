@@ -28,6 +28,9 @@ notebooks/imputation.ipynb
 # Ignore secret folder completely
 data/secret/
 
+# Research-specific analytical datasets
+/data/analysis/
+
 # --------------------------------------
 # Local debugging data
 # --------------------------------------
